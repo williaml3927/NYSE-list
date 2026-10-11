@@ -2592,14 +2592,6 @@
     "Name": "Claritev Corporation"
   },
   {
-    "Symbol": "CTGG",
-    "Name": "CTGG"
-  },
-  {
-    "Symbol": "CTHH",
-    "Name": "CTHH"
-  },
-  {
     "Symbol": "CTO",
     "Name": "CTO Realty Growth, Inc."
   },
@@ -2780,18 +2772,6 @@
     "Name": "DoubleLine Opportunistic Credit Fund"
   },
   {
-    "Symbol": "DBRG^H",
-    "Name": "DBRG^H"
-  },
-  {
-    "Symbol": "DBRG^I",
-    "Name": "DBRG^I"
-  },
-  {
-    "Symbol": "DBRG^J",
-    "Name": "DBRG^J"
-  },
-  {
     "Symbol": "DCBG",
     "Name": "DCBG"
   },
@@ -2826,14 +2806,6 @@
   {
     "Symbol": "DDL",
     "Name": "Dingdong (Cayman) Limited"
-  },
-  {
-    "Symbol": "DDS",
-    "Name": "Dillard's, Inc."
-  },
-  {
-    "Symbol": "DDT",
-    "Name": "Dillards Capital Trust I CAP SECS 7.5%"
   },
   {
     "Symbol": "DE",
@@ -3138,6 +3110,10 @@
   {
     "Symbol": "DX^C",
     "Name": "DX^C"
+  },
+  {
+    "Symbol": "DX^D",
+    "Name": "DX^D"
   },
   {
     "Symbol": "DY",
@@ -3564,10 +3540,6 @@
     "Name": "Elastic N.V."
   },
   {
-    "Symbol": "ET",
-    "Name": "Energy Transfer LP"
-  },
-  {
     "Symbol": "ETB",
     "Name": "Eaton Vance Tax-Managed Buy-Write Income Fund"
   },
@@ -3622,10 +3594,6 @@
   {
     "Symbol": "ETY",
     "Name": "Eaton Vance Tax-Managed Diversified Equity Income Fund"
-  },
-  {
-    "Symbol": "ET^I",
-    "Name": "ET^I"
   },
   {
     "Symbol": "EVAC",
@@ -4308,10 +4276,6 @@
     "Name": "Strats Trust Wal Mart Stores Inc. STRT CTF 05-4"
   },
   {
-    "Symbol": "GJR",
-    "Name": "Strats Trust For Procter &amp; Gambel Security CTF 2006-1"
-  },
-  {
     "Symbol": "GJS",
     "Name": "STRATS Trust for Goldman Sachs Group Securities, Series 2006-2"
   },
@@ -4574,10 +4538,6 @@
   {
     "Symbol": "GVA",
     "Name": "Granite Construction Incorporated"
-  },
-  {
-    "Symbol": "GWH",
-    "Name": "ESS Tech, Inc."
   },
   {
     "Symbol": "GWRE",
@@ -5244,10 +5204,6 @@
     "Name": "Janus International Group, Inc."
   },
   {
-    "Symbol": "JBK",
-    "Name": "Corporate Backed Trust Certificates, Goldman Sachs Capital I Securities-Backed Series 2004-6 04-6 A1 3.50"
-  },
-  {
     "Symbol": "JBL",
     "Name": "Jabil Inc."
   },
@@ -5878,10 +5834,6 @@
   {
     "Symbol": "LUCK",
     "Name": "Lucky Strike Entertainment Corporation"
-  },
-  {
-    "Symbol": "LUMN",
-    "Name": "Lumen Technologies, Inc."
   },
   {
     "Symbol": "LUV",
@@ -8828,6 +8780,10 @@
     "Name": "Champion Homes, Inc."
   },
   {
+    "Symbol": "SKYD",
+    "Name": "Skydance Corporation"
+  },
+  {
     "Symbol": "SKYH",
     "Name": "Sky Harbour Group Corporation"
   },
@@ -9228,16 +9184,8 @@
     "Name": "Sun Communities, Inc."
   },
   {
-    "Symbol": "SUN",
-    "Name": "Sunoco LP"
-  },
-  {
     "Symbol": "SUNB",
     "Name": "Sunbelt Rentals Holdings, Inc."
-  },
-  {
-    "Symbol": "SUNC",
-    "Name": "SunocoCorp LLC"
   },
   {
     "Symbol": "SUPV",
@@ -9784,10 +9732,6 @@
     "Name": "The Taiwan Fund, Inc."
   },
   {
-    "Symbol": "TWOD",
-    "Name": "Two Harbors Investment Corp."
-  },
-  {
     "Symbol": "TX",
     "Name": "Ternium S.A."
   },
@@ -9958,10 +9902,6 @@
   {
     "Symbol": "USA",
     "Name": "Liberty All-Star Equity Fund"
-  },
-  {
-    "Symbol": "USAC",
-    "Name": "USA Compression Partners, LP"
   },
   {
     "Symbol": "USB",

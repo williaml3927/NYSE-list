@@ -416,6 +416,10 @@
     "Name": "The Gabelli Global Utility & Income Trust"
   },
   {
+    "Symbol": "GLU^A",
+    "Name": "GLU^A"
+  },
+  {
     "Symbol": "GLU^B",
     "Name": "GLU^B"
   },
@@ -738,6 +742,10 @@
   {
     "Symbol": "NSRX",
     "Name": "Nasus Pharma Ltd."
+  },
+  {
+    "Symbol": "NSTR",
+    "Name": "NorthStar Earth & Space Enterprises, Inc."
   },
   {
     "Symbol": "NTIP",
@@ -1116,6 +1124,10 @@
     "Name": "VIDA Global Inc."
   },
   {
+    "Symbol": "VJET",
+    "Name": "Flyte Aviation, Inc."
+  },
+  {
     "Symbol": "VKI",
     "Name": "Invesco Advantage Municipal Income Trust II"
   },
@@ -1126,10 +1138,6 @@
   {
     "Symbol": "VNTG",
     "Name": "Vantage Corp"
-  },
-  {
-    "Symbol": "VTAK",
-    "Name": "Catheter Precision, Inc."
   },
   {
     "Symbol": "VZLA",
