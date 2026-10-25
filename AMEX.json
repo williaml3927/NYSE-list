@@ -244,6 +244,10 @@
     "Name": "Dakota Gold Corp."
   },
   {
+    "Symbol": "DCM",
+    "Name": "DeFiCapital Markets, Inc."
+  },
+  {
     "Symbol": "DDC",
     "Name": "DDC Enterprise Limited"
   },
@@ -820,6 +824,10 @@
     "Name": "PCG^H"
   },
   {
+    "Symbol": "PCG^I",
+    "Name": "PCG^I"
+  },
+  {
     "Symbol": "PED",
     "Name": "PEDEVCO Corp."
   },
@@ -1096,10 +1104,6 @@
     "Name": "Reaves Utility Income Fund"
   },
   {
-    "Symbol": "UUU",
-    "Name": "Universal Safety Products, Inc"
-  },
-  {
     "Symbol": "UUUU",
     "Name": "Energy Fuels Inc."
   },
@@ -1162,9 +1166,5 @@
   {
     "Symbol": "ZDGE",
     "Name": "Zedge, Inc."
-  },
-  {
-    "Symbol": "ZONE",
-    "Name": "CleanCore Solutions, Inc."
   }
 ]

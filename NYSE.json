@@ -144,10 +144,6 @@
     "Name": "Virtus Diversified Income & Convertible Fund"
   },
   {
-    "Symbol": "ACVA",
-    "Name": "ACV Auctions Inc."
-  },
-  {
     "Symbol": "AD",
     "Name": "Array Digital Infrastructure, Inc."
   },
@@ -870,10 +866,6 @@
   {
     "Symbol": "ATI",
     "Name": "ATI Inc."
-  },
-  {
-    "Symbol": "ATKR",
-    "Name": "Atkore Inc."
   },
   {
     "Symbol": "ATMU",
@@ -1840,10 +1832,6 @@
     "Name": "Boyd Gaming Corporation"
   },
   {
-    "Symbol": "BZH",
-    "Name": "Beazer Homes USA, Inc."
-  },
-  {
     "Symbol": "C",
     "Name": "Citigroup Inc."
   },
@@ -2002,10 +1990,6 @@
   {
     "Symbol": "CDRE",
     "Name": "Cadre Holdings, Inc."
-  },
-  {
-    "Symbol": "CDR^B",
-    "Name": "CDR^B"
   },
   {
     "Symbol": "CDR^C",
@@ -4276,14 +4260,6 @@
     "Name": "Strats Trust Wal Mart Stores Inc. STRT CTF 05-4"
   },
   {
-    "Symbol": "GJP",
-    "Name": "STRATS Trust For Dominion Resources Inc. Securities, Series 2005-6"
-  },
-  {
-    "Symbol": "GJR",
-    "Name": "Strats Trust For Procter &amp; Gambel Security CTF 2006-1"
-  },
-  {
     "Symbol": "GJS",
     "Name": "STRATS Trust for Goldman Sachs Group Securities, Series 2006-2"
   },
@@ -5040,6 +5016,10 @@
     "Name": "IIPR^A"
   },
   {
+    "Symbol": "IIPR^B",
+    "Name": "IIPR^B"
+  },
+  {
     "Symbol": "IMAX",
     "Name": "IMAX Corporation"
   },
@@ -5206,6 +5186,10 @@
   {
     "Symbol": "JBI",
     "Name": "Janus International Group, Inc."
+  },
+  {
+    "Symbol": "JBK",
+    "Name": "Corporate Backed Trust Certificates, Goldman Sachs Capital I Securities-Backed Series 2004-6 04-6 A1 3.50"
   },
   {
     "Symbol": "JBL",
@@ -7468,10 +7452,6 @@
     "Name": "Adams Natural Resources Fund, Inc."
   },
   {
-    "Symbol": "PERF",
-    "Name": "Perfect Corp."
-  },
-  {
     "Symbol": "PEW",
     "Name": "GrabAGun Digital Holdings Inc."
   },
@@ -8046,10 +8026,6 @@
   {
     "Symbol": "RCUS",
     "Name": "Arcus Biosciences, Inc."
-  },
-  {
-    "Symbol": "RC^C",
-    "Name": "RC^C"
   },
   {
     "Symbol": "RC^E",
@@ -8954,6 +8930,10 @@
   {
     "Symbol": "SPE",
     "Name": "Special Opportunities Fund, Inc."
+  },
+  {
+    "Symbol": "SPE^C",
+    "Name": "SPE^C"
   },
   {
     "Symbol": "SPG",
