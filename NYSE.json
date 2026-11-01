@@ -84,10 +84,6 @@
     "Name": "Abacus Global Management, Inc."
   },
   {
-    "Symbol": "ACA",
-    "Name": "Arcosa, Inc."
-  },
-  {
     "Symbol": "ACCO",
     "Name": "ACCO Brands Corporation"
   },
@@ -1992,6 +1988,10 @@
     "Name": "Cadre Holdings, Inc."
   },
   {
+    "Symbol": "CDR^B",
+    "Name": "CDR^B"
+  },
+  {
     "Symbol": "CDR^C",
     "Name": "CDR^C"
   },
@@ -3216,10 +3216,6 @@
     "Name": "EFC^C"
   },
   {
-    "Symbol": "EFC^D",
-    "Name": "EFC^D"
-  },
-  {
     "Symbol": "EFOR",
     "Name": "Everforth"
   },
@@ -3268,10 +3264,6 @@
     "Name": "Eagle Point Income Company Inc."
   },
   {
-    "Symbol": "EICA",
-    "Name": "Eagle Point Income Company Inc."
-  },
-  {
     "Symbol": "EIG",
     "Name": "Employers Holdings, Inc."
   },
@@ -3302,10 +3294,6 @@
   {
     "Symbol": "ELLA",
     "Name": "Ellington Credit Company"
-  },
-  {
-    "Symbol": "ELME",
-    "Name": "Elme Communities"
   },
   {
     "Symbol": "ELPC",
@@ -4260,10 +4248,6 @@
     "Name": "Strats Trust Wal Mart Stores Inc. STRT CTF 05-4"
   },
   {
-    "Symbol": "GJS",
-    "Name": "STRATS Trust for Goldman Sachs Group Securities, Series 2006-2"
-  },
-  {
     "Symbol": "GJT",
     "Name": "Strats(SM) Trust For Allstate Corp Securities, Series 2006-3 06-3 ASSET BKD"
   },
@@ -5186,10 +5170,6 @@
   {
     "Symbol": "JBI",
     "Name": "Janus International Group, Inc."
-  },
-  {
-    "Symbol": "JBK",
-    "Name": "Corporate Backed Trust Certificates, Goldman Sachs Capital I Securities-Backed Series 2004-6 04-6 A1 3.50"
   },
   {
     "Symbol": "JBL",
@@ -6332,8 +6312,12 @@
     "Name": "Madison Square Garden Entertainment Corp."
   },
   {
-    "Symbol": "MSGS",
-    "Name": "Madison Square Garden Sports Corp."
+    "Symbol": "MSGK",
+    "Name": "MSG Knickerbockers Corp."
+  },
+  {
+    "Symbol": "MSGR",
+    "Name": "MSG Rangers Corp."
   },
   {
     "Symbol": "MSI",
@@ -7924,10 +7908,6 @@
     "Name": "Phoenix Education Partners, Inc."
   },
   {
-    "Symbol": "PYT",
-    "Name": "PPLUS Trust Series GSC-2 GSC 2 CT FL RT"
-  },
-  {
     "Symbol": "Q",
     "Name": "Qnity Electronics, Inc."
   },
@@ -8026,6 +8006,10 @@
   {
     "Symbol": "RCUS",
     "Name": "Arcus Biosciences, Inc."
+  },
+  {
+    "Symbol": "RC^C",
+    "Name": "RC^C"
   },
   {
     "Symbol": "RC^E",
@@ -8442,10 +8426,6 @@
   {
     "Symbol": "SAH",
     "Name": "Sonic Automotive, Inc."
-  },
-  {
-    "Symbol": "SAJ",
-    "Name": "Saratoga Investment Corp 8.00%"
   },
   {
     "Symbol": "SAM",
@@ -10266,10 +10246,6 @@
   {
     "Symbol": "WEA",
     "Name": "Western Asset Premier Bond Fund"
-  },
-  {
-    "Symbol": "WEAV",
-    "Name": "Weave Communications, Inc."
   },
   {
     "Symbol": "WEC",

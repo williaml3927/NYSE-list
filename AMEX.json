@@ -80,6 +80,10 @@
     "Name": "AXIL Brands, Inc."
   },
   {
+    "Symbol": "AZTR",
+    "Name": "Azitra, Inc."
+  },
+  {
     "Symbol": "BATL",
     "Name": "Battalion Oil Corporation"
   },
@@ -90,10 +94,6 @@
   {
     "Symbol": "BCV",
     "Name": "Bancroft Fund Ltd."
-  },
-  {
-    "Symbol": "BCV^A",
-    "Name": "BCV^A"
   },
   {
     "Symbol": "BDL",
@@ -464,6 +464,10 @@
     "Name": "Gran Tierra Energy Inc."
   },
   {
+    "Symbol": "GUNN",
+    "Name": "Gunnison Copper Corp."
+  },
+  {
     "Symbol": "HLSQ",
     "Name": "Tessera Defense and Homeland Security"
   },
@@ -772,10 +776,6 @@
     "Name": "OptimumBank Holdings, Inc."
   },
   {
-    "Symbol": "OPP^C",
-    "Name": "OPP^C"
-  },
-  {
     "Symbol": "OPTT",
     "Name": "Ocean Power Technologies, Inc."
   },
@@ -790,10 +790,6 @@
   {
     "Symbol": "PAAI",
     "Name": "Paradium AI, Inc."
-  },
-  {
-    "Symbol": "PAPL",
-    "Name": "Pineapple Financial Inc."
   },
   {
     "Symbol": "PCG^A",
@@ -816,16 +812,8 @@
     "Name": "PCG^E"
   },
   {
-    "Symbol": "PCG^G",
-    "Name": "PCG^G"
-  },
-  {
     "Symbol": "PCG^H",
     "Name": "PCG^H"
-  },
-  {
-    "Symbol": "PCG^I",
-    "Name": "PCG^I"
   },
   {
     "Symbol": "PED",
@@ -862,6 +850,10 @@
   {
     "Symbol": "PTHS",
     "Name": "Pelthos Therapeutics Inc."
+  },
+  {
+    "Symbol": "PTIV",
+    "Name": "Pineapple Financial Inc."
   },
   {
     "Symbol": "PW",
