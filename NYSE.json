@@ -1276,6 +1276,10 @@
     "Name": "BFH^B"
   },
   {
+    "Symbol": "BFH^C",
+    "Name": "BFH^C"
+  },
+  {
     "Symbol": "BFLY",
     "Name": "Butterfly Network, Inc."
   },
@@ -1924,10 +1928,6 @@
     "Name": "Community Financial System, Inc."
   },
   {
-    "Symbol": "CBZ",
-    "Name": "CBIZ, Inc."
-  },
-  {
     "Symbol": "CC",
     "Name": "The Chemours Company"
   },
@@ -2117,6 +2117,10 @@
   },
   {
     "Symbol": "CIG",
+    "Name": "Companhia Energ\u00e9tica de Minas Gerais - CEMIG"
+  },
+  {
+    "Symbol": "CIG-C",
     "Name": "Companhia Energ\u00e9tica de Minas Gerais - CEMIG"
   },
   {
@@ -3216,6 +3220,10 @@
     "Name": "EFC^C"
   },
   {
+    "Symbol": "EFC^D",
+    "Name": "EFC^D"
+  },
+  {
     "Symbol": "EFOR",
     "Name": "Everforth"
   },
@@ -4144,6 +4152,10 @@
     "Name": "Greif, Inc."
   },
   {
+    "Symbol": "GEF-B",
+    "Name": "Greif, Inc."
+  },
+  {
     "Symbol": "GEL",
     "Name": "Genesis Energy, L.P."
   },
@@ -4244,8 +4256,16 @@
     "Name": "STRATS Trust for United States Cellular Corp. Securities, Series 2004-6 STRATS 6.375"
   },
   {
-    "Symbol": "GJO",
-    "Name": "Strats Trust Wal Mart Stores Inc. STRT CTF 05-4"
+    "Symbol": "GJP",
+    "Name": "STRATS Trust For Dominion Resources Inc. Securities, Series 2005-6"
+  },
+  {
+    "Symbol": "GJR",
+    "Name": "Strats Trust For Procter &amp; Gambel Security CTF 2006-1"
+  },
+  {
+    "Symbol": "GJS",
+    "Name": "STRATS Trust for Goldman Sachs Group Securities, Series 2006-2"
   },
   {
     "Symbol": "GJT",
@@ -4694,14 +4714,6 @@
   {
     "Symbol": "HLN",
     "Name": "Haleon plc"
-  },
-  {
-    "Symbol": "HLT",
-    "Name": "Hilton Worldwide Holdings Inc."
-  },
-  {
-    "Symbol": "HL^B",
-    "Name": "HL^B"
   },
   {
     "Symbol": "HMC",
@@ -5576,10 +5588,6 @@
     "Name": "Credit-Enhanced Corts Trust Aon"
   },
   {
-    "Symbol": "KVUE",
-    "Name": "Kenvue Inc."
-  },
-  {
     "Symbol": "KVYO",
     "Name": "Klaviyo, Inc."
   },
@@ -5661,6 +5669,10 @@
   },
   {
     "Symbol": "LEN",
+    "Name": "Lennar Corporation"
+  },
+  {
+    "Symbol": "LEN-B",
     "Name": "Lennar Corporation"
   },
   {
@@ -5822,14 +5834,6 @@
   {
     "Symbol": "LW",
     "Name": "Lamb Weston Holdings, Inc."
-  },
-  {
-    "Symbol": "LXP",
-    "Name": "LXP Industrial Trust"
-  },
-  {
-    "Symbol": "LXP^C",
-    "Name": "LXP^C"
   },
   {
     "Symbol": "LXU",
@@ -6160,6 +6164,10 @@
     "Name": "McCormick & Company, Incorporated"
   },
   {
+    "Symbol": "MKC-V",
+    "Name": "McCormick & Company, Incorporated"
+  },
+  {
     "Symbol": "MKL",
     "Name": "Markel Group Inc."
   },
@@ -6222,6 +6230,10 @@
   {
     "Symbol": "MOD",
     "Name": "Modine Manufacturing Company"
+  },
+  {
+    "Symbol": "MOG-B",
+    "Name": "Moog Inc."
   },
   {
     "Symbol": "MOGU",
@@ -7908,6 +7920,10 @@
     "Name": "Phoenix Education Partners, Inc."
   },
   {
+    "Symbol": "PYT",
+    "Name": "PPLUS Trust Series GSC-2 GSC 2 CT FL RT"
+  },
+  {
     "Symbol": "Q",
     "Name": "Qnity Electronics, Inc."
   },
@@ -7962,10 +7978,6 @@
   {
     "Symbol": "RAL",
     "Name": "Ralliant Corporation"
-  },
-  {
-    "Symbol": "RAMP",
-    "Name": "LiveRamp Holdings, Inc."
   },
   {
     "Symbol": "RBA",
@@ -8426,6 +8438,10 @@
   {
     "Symbol": "SAH",
     "Name": "Sonic Automotive, Inc."
+  },
+  {
+    "Symbol": "SAJ",
+    "Name": "Saratoga Investment Corp 8.00%"
   },
   {
     "Symbol": "SAM",
@@ -8910,10 +8926,6 @@
   {
     "Symbol": "SPE",
     "Name": "Special Opportunities Fund, Inc."
-  },
-  {
-    "Symbol": "SPE^C",
-    "Name": "SPE^C"
   },
   {
     "Symbol": "SPG",
@@ -9769,6 +9781,10 @@
   },
   {
     "Symbol": "UHAL",
+    "Name": "U-Haul Holding Company"
+  },
+  {
+    "Symbol": "UHAL-B",
     "Name": "U-Haul Holding Company"
   },
   {

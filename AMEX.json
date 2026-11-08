@@ -96,6 +96,10 @@
     "Name": "Bancroft Fund Ltd."
   },
   {
+    "Symbol": "BCV^A",
+    "Name": "BCV^A"
+  },
+  {
     "Symbol": "BDL",
     "Name": "Flanigan's Enterprises, Inc."
   },
@@ -382,10 +386,6 @@
   {
     "Symbol": "GBR",
     "Name": "New Concept Energy, Inc."
-  },
-  {
-    "Symbol": "GCDT",
-    "Name": "Green Circle Decarbonize Techno"
   },
   {
     "Symbol": "GENC",
@@ -776,6 +776,10 @@
     "Name": "OptimumBank Holdings, Inc."
   },
   {
+    "Symbol": "OPP^C",
+    "Name": "OPP^C"
+  },
+  {
     "Symbol": "OPTT",
     "Name": "Ocean Power Technologies, Inc."
   },
@@ -810,6 +814,10 @@
   {
     "Symbol": "PCG^E",
     "Name": "PCG^E"
+  },
+  {
+    "Symbol": "PCG^G",
+    "Name": "PCG^G"
   },
   {
     "Symbol": "PCG^H",
@@ -1158,5 +1166,9 @@
   {
     "Symbol": "ZDGE",
     "Name": "Zedge, Inc."
+  },
+  {
+    "Symbol": "ZONE",
+    "Name": "CleanCore Solutions, Inc."
   }
 ]
