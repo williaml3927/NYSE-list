@@ -148,10 +148,6 @@
     "Name": "Acadia Healthcare Company, Inc."
   },
   {
-    "Symbol": "ACHV",
-    "Name": "Achieve Life Sciences, Inc."
-  },
-  {
     "Symbol": "ACIC",
     "Name": "American Coastal Insurance Corporation"
   },
@@ -724,6 +720,10 @@
     "Name": "Alpex Acquisition Corporation"
   },
   {
+    "Symbol": "ALPXR",
+    "Name": "Alpex Acquisition Corporation"
+  },
+  {
     "Symbol": "ALRM",
     "Name": "Alarm.com Holdings, Inc."
   },
@@ -936,6 +936,10 @@
     "Name": "StoneBridge Acquisition II Corporation"
   },
   {
+    "Symbol": "APACR",
+    "Name": "StoneBridge Acquisition II Corporation"
+  },
+  {
     "Symbol": "APC",
     "Name": "ARKO Petroleum Corp."
   },
@@ -958,6 +962,10 @@
   {
     "Symbol": "APMC",
     "Name": "AmperCap Acquisition Company Ordinary Shares"
+  },
+  {
+    "Symbol": "APMCR",
+    "Name": "AmperCap Acquisition Company"
   },
   {
     "Symbol": "APMD",
@@ -989,6 +997,10 @@
   },
   {
     "Symbol": "APUR",
+    "Name": "Aperture AC"
+  },
+  {
+    "Symbol": "APURR",
     "Name": "Aperture AC"
   },
   {
@@ -1058,6 +1070,10 @@
   {
     "Symbol": "ARCL",
     "Name": "ARC Group Acquisition I Corp Class A Ordinary Shares"
+  },
+  {
+    "Symbol": "ARCLR",
+    "Name": "ARC Group Acquisition I Corp Right"
   },
   {
     "Symbol": "ARCT",
@@ -1173,6 +1189,10 @@
   },
   {
     "Symbol": "ASPC",
+    "Name": "A SPAC III Acquisition Corp."
+  },
+  {
+    "Symbol": "ASPCR",
     "Name": "A SPAC III Acquisition Corp."
   },
   {
@@ -2068,6 +2088,10 @@
     "Name": "Blueport Acquisition Ltd"
   },
   {
+    "Symbol": "BPACR",
+    "Name": "Blueport Acquisition Ltd"
+  },
+  {
     "Symbol": "BPOP",
     "Name": "Popular, Inc."
   },
@@ -2308,10 +2332,6 @@
     "Name": "The Baldwin Insurance Group, Inc."
   },
   {
-    "Symbol": "BWMN",
-    "Name": "Bowman Consulting Group Ltd."
-  },
-  {
     "Symbol": "BXBL",
     "Name": "Boxabl Inc."
   },
@@ -2473,6 +2493,10 @@
   },
   {
     "Symbol": "CATL",
+    "Name": "Catalyst Acquisition Corp."
+  },
+  {
+    "Symbol": "CATLR",
     "Name": "Catalyst Acquisition Corp."
   },
   {
@@ -2992,10 +3016,6 @@
     "Name": "Clearfield, Inc."
   },
   {
-    "Symbol": "CLGN",
-    "Name": "CollPlant Biotechnologies Ltd."
-  },
-  {
     "Symbol": "CLIK",
     "Name": "Click Holdings Limited"
   },
@@ -3324,6 +3344,10 @@
     "Name": "Cal Redwood Acquisition Corp."
   },
   {
+    "Symbol": "CRAQR",
+    "Name": "Cal Redwood Acquisition Corp."
+  },
+  {
     "Symbol": "CRBP",
     "Name": "Corbus Pharmaceuticals Holdings, Inc."
   },
@@ -3374,6 +3398,10 @@
   {
     "Symbol": "CRML",
     "Name": "Critical Metals Corp."
+  },
+  {
+    "Symbol": "CRMN",
+    "Name": "Skyline Builders Group Holding Limited"
   },
   {
     "Symbol": "CRMT",
@@ -4052,6 +4080,10 @@
     "Name": "DT Cloud Star Acquisition Corporation"
   },
   {
+    "Symbol": "DTSQR",
+    "Name": "DT Cloud Star Acquisition Corporation"
+  },
+  {
     "Symbol": "DTSS",
     "Name": "Datasea Inc."
   },
@@ -4508,6 +4540,10 @@
     "Name": "Eureka Acquisition Corp"
   },
   {
+    "Symbol": "EURKR",
+    "Name": "Eureka Acquisition Corp"
+  },
+  {
     "Symbol": "EVAX",
     "Name": "Evaxion A/S"
   },
@@ -4614,10 +4650,6 @@
   {
     "Symbol": "EZPW",
     "Name": "EZCORP, Inc."
-  },
-  {
-    "Symbol": "EZRA",
-    "Name": "Reliance Global Group, Inc."
   },
   {
     "Symbol": "FA",
@@ -4912,6 +4944,10 @@
     "Name": "ARC Group Securities Acquisition I Class A Ordinary Shares"
   },
   {
+    "Symbol": "FJDIR",
+    "Name": "ARC Group Securities Acquisition I Rights"
+  },
+  {
     "Symbol": "FKWL",
     "Name": "Franklin Wireless Corp."
   },
@@ -4977,6 +5013,10 @@
   },
   {
     "Symbol": "FMAC",
+    "Name": "Future Money Acquisition Corporation"
+  },
+  {
+    "Symbol": "FMACR",
     "Name": "Future Money Acquisition Corporation"
   },
   {
@@ -5968,6 +6008,10 @@
     "Name": "Harvard Ave Acquisition Corporation"
   },
   {
+    "Symbol": "HAVAR",
+    "Name": "Harvard Ave Acquisition Corporation"
+  },
+  {
     "Symbol": "HBAN",
     "Name": "Huntington Bancshares Incorporated"
   },
@@ -6328,6 +6372,10 @@
     "Name": "HUB Cyber Security Ltd."
   },
   {
+    "Symbol": "HUBCZ",
+    "Name": "HUB Cyber Security Ltd."
+  },
+  {
     "Symbol": "HUBG",
     "Name": "Hub Group, Inc."
   },
@@ -6564,6 +6612,10 @@
     "Name": "Invest Green Acquisition Corporation"
   },
   {
+    "Symbol": "IGACR",
+    "Name": "Invest Green Acquisition Corporation"
+  },
+  {
     "Symbol": "IGIC",
     "Name": "International General Insurance Holdings Ltd."
   },
@@ -6758,10 +6810,6 @@
   {
     "Symbol": "INLF",
     "Name": "INLIF Limited"
-  },
-  {
-    "Symbol": "INM",
-    "Name": "InMed Pharmaceuticals Inc."
   },
   {
     "Symbol": "INMB",
@@ -7164,6 +7212,10 @@
     "Name": "Jones Ventures INTL Acquisition1 Corp"
   },
   {
+    "Symbol": "JONER",
+    "Name": "Jones Ventures INTL Acquisition1 Corp"
+  },
+  {
     "Symbol": "JOUT",
     "Name": "Johnson Outdoors Inc."
   },
@@ -7242,10 +7294,6 @@
   {
     "Symbol": "KARO",
     "Name": "Karooooo Ltd."
-  },
-  {
-    "Symbol": "KAZR",
-    "Name": "Skyline Builders Group Holding Limited"
   },
   {
     "Symbol": "KBON",
@@ -7406,10 +7454,6 @@
   {
     "Symbol": "KPRX",
     "Name": "Kiora Pharmaceuticals, Inc."
-  },
-  {
-    "Symbol": "KPTI",
-    "Name": "Karyopharm Therapeutics Inc."
   },
   {
     "Symbol": "KRAQ",
@@ -7630,6 +7674,10 @@
   {
     "Symbol": "LECO",
     "Name": "Lincoln Electric Holdings, Inc."
+  },
+  {
+    "Symbol": "LEDR",
+    "Name": "Leader's Advantage Acquisition Corp."
   },
   {
     "Symbol": "LEDS",
@@ -8220,6 +8268,10 @@
     "Name": "Mountain Crest Acquisition 6 Corp."
   },
   {
+    "Symbol": "MCAHR",
+    "Name": "Mountain Crest Acquisition 6 Corp."
+  },
+  {
     "Symbol": "MCBS",
     "Name": "MetroCity Bankshares, Inc."
   },
@@ -8776,6 +8828,10 @@
     "Name": "Materialise NV"
   },
   {
+    "Symbol": "MTRI",
+    "Name": "Mentari Therapeutics, Inc."
+  },
+  {
     "Symbol": "MTRX",
     "Name": "Matrix Service Company"
   },
@@ -8988,6 +9044,10 @@
     "Name": "Southern Cross Acquisition I Corp. Ordinary Shares"
   },
   {
+    "Symbol": "NCOOR",
+    "Name": "Southern Cross Acquisition I Corp. Rights"
+  },
+  {
     "Symbol": "NCPL",
     "Name": "Netcapital Inc."
   },
@@ -9074,6 +9134,10 @@
   {
     "Symbol": "NEWTI",
     "Name": "NewtekOne, Inc. 8.00% Fixed Rate Senior Notes due 2028"
+  },
+  {
+    "Symbol": "NEWTO",
+    "Name": "NewtekOne"
   },
   {
     "Symbol": "NEWTP",
@@ -9237,6 +9301,10 @@
   },
   {
     "Symbol": "NOEM",
+    "Name": "CO2 Energy Transition Corp."
+  },
+  {
+    "Symbol": "NOEMR",
     "Name": "CO2 Energy Transition Corp."
   },
   {
@@ -9532,10 +9600,6 @@
     "Name": "Next Technology Holding Inc."
   },
   {
-    "Symbol": "NXXT",
-    "Name": "NextNRG, Inc."
-  },
-  {
     "Symbol": "NYAX",
     "Name": "Nayax Ltd."
   },
@@ -9604,6 +9668,10 @@
     "Name": "OceanLight Acquisition Corporation Ordinary Shares"
   },
   {
+    "Symbol": "OCLTR",
+    "Name": "OceanLight Acquisition Corporation Rights"
+  },
+  {
     "Symbol": "OCS",
     "Name": "Oculis Holding AG"
   },
@@ -9664,11 +9732,19 @@
     "Name": "OFS Capital Corporation"
   },
   {
+    "Symbol": "OGGWZ",
+    "Name": "Osisko Gold Group Inc."
+  },
+  {
     "Symbol": "OGI",
     "Name": "Organigram Global Inc."
   },
   {
     "Symbol": "OHAC",
+    "Name": "Oceanhawk Acquisition Corp"
+  },
+  {
+    "Symbol": "OHACR",
     "Name": "Oceanhawk Acquisition Corp"
   },
   {
@@ -10121,6 +10197,10 @@
   },
   {
     "Symbol": "PAXG",
+    "Name": "Pine Tree Acquisition Corp."
+  },
+  {
+    "Symbol": "PAXGR",
     "Name": "Pine Tree Acquisition Corp."
   },
   {
@@ -10776,10 +10856,6 @@
     "Name": "Protagonist Therapeutics, Inc."
   },
   {
-    "Symbol": "PTLE",
-    "Name": "PTL Limited"
-  },
-  {
     "Symbol": "PTLO",
     "Name": "Portillo's Inc."
   },
@@ -10976,7 +11052,15 @@
     "Name": "QuickLogic Corporation"
   },
   {
+    "Symbol": "QUIT",
+    "Name": "Achieve Life Sciences, Inc."
+  },
+  {
     "Symbol": "QUMS",
+    "Name": "Quantumsphere Acquisition Corporation"
+  },
+  {
+    "Symbol": "QUMSR",
     "Name": "Quantumsphere Acquisition Corporation"
   },
   {
@@ -11448,10 +11532,6 @@
     "Name": "Roivant Sciences Ltd."
   },
   {
-    "Symbol": "ROKU",
-    "Name": "Roku, Inc."
-  },
-  {
     "Symbol": "ROMA",
     "Name": "Roma Green Finance Limited"
   },
@@ -11778,6 +11858,14 @@
   {
     "Symbol": "SCPQ",
     "Name": "Social Commerce Partners Corporation"
+  },
+  {
+    "Symbol": "SCQC",
+    "Name": "SPACCircle Acquisition Corp."
+  },
+  {
+    "Symbol": "SCQCR",
+    "Name": "SPACCircle Acquisition Corp."
   },
   {
     "Symbol": "SCSC",
@@ -12480,6 +12568,10 @@
     "Name": "Starry Sea Acquisition Corp"
   },
   {
+    "Symbol": "SSEAR",
+    "Name": "Starry Sea Acquisition Corp"
+  },
+  {
     "Symbol": "SSII",
     "Name": "SS Innovations International, Inc."
   },
@@ -12809,6 +12901,10 @@
   },
   {
     "Symbol": "TAVI",
+    "Name": "Tavia Acquisition Corp."
+  },
+  {
+    "Symbol": "TAVIR",
     "Name": "Tavia Acquisition Corp."
   },
   {
@@ -13644,6 +13740,10 @@
     "Name": "UY Scuti Acquisition Corp."
   },
   {
+    "Symbol": "UYSCR",
+    "Name": "UY Scuti Acquisition Corp."
+  },
+  {
     "Symbol": "UZX",
     "Name": "Linkage Global Inc"
   },
@@ -14120,6 +14220,10 @@
     "Name": "Wheeler Real Estate Investment Trust, Inc."
   },
   {
+    "Symbol": "WHLRL",
+    "Name": "Wheeler Real Estate Investment Trust, Inc."
+  },
+  {
     "Symbol": "WHLRP",
     "Name": "Wheeler Real Estate Investment Trust, Inc."
   },
@@ -14280,6 +14384,10 @@
     "Name": "Wintergreen Acquisition Corp."
   },
   {
+    "Symbol": "WTGUR",
+    "Name": "Wintergreen Acquisition Corp."
+  },
+  {
     "Symbol": "WTW",
     "Name": "Willis Towers Watson Public Limited Company"
   },
@@ -14382,6 +14490,10 @@
   {
     "Symbol": "XGN",
     "Name": "Exagen Inc."
+  },
+  {
+    "Symbol": "XGPU",
+    "Name": "Reliance Global Group, Inc."
   },
   {
     "Symbol": "XHG",
@@ -14698,5 +14810,9 @@
   {
     "Symbol": "ZYME",
     "Name": "Zymeworks Inc."
+  },
+  {
+    "Symbol": "ZYN",
+    "Name": "PTL Limited"
   }
 ]

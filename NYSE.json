@@ -724,10 +724,6 @@
     "Name": "ARES^B"
   },
   {
-    "Symbol": "ARI",
-    "Name": "Apollo Commercial Real Estate Finance, Inc."
-  },
-  {
     "Symbol": "ARIS",
     "Name": "Aris Mining Corporation"
   },
@@ -2030,14 +2026,6 @@
   {
     "Symbol": "CFND",
     "Name": "C1 Fund Inc."
-  },
-  {
-    "Symbol": "CFR",
-    "Name": "Cullen/Frost Bankers, Inc."
-  },
-  {
-    "Symbol": "CFR^B",
-    "Name": "CFR^B"
   },
   {
     "Symbol": "CFTR^A",
@@ -4256,6 +4244,10 @@
     "Name": "STRATS Trust for United States Cellular Corp. Securities, Series 2004-6 STRATS 6.375"
   },
   {
+    "Symbol": "GJO",
+    "Name": "Strats Trust Wal Mart Stores Inc. STRT CTF 05-4"
+  },
+  {
     "Symbol": "GJP",
     "Name": "STRATS Trust For Dominion Resources Inc. Securities, Series 2005-6"
   },
@@ -4716,6 +4708,10 @@
     "Name": "Haleon plc"
   },
   {
+    "Symbol": "HL^B",
+    "Name": "HL^B"
+  },
+  {
     "Symbol": "HMC",
     "Name": "Honda Motor Co., Ltd."
   },
@@ -4890,6 +4886,10 @@
   {
     "Symbol": "HY",
     "Name": "Hyster-Yale, Inc."
+  },
+  {
+    "Symbol": "HYAC",
+    "Name": "Haymaker Acquisition Corp. 4"
   },
   {
     "Symbol": "HYI",
@@ -7872,10 +7872,6 @@
     "Name": "Pearson plc"
   },
   {
-    "Symbol": "PSQH",
-    "Name": "PSQ Holdings, Inc."
-  },
-  {
     "Symbol": "PSTL",
     "Name": "Postal Realty Trust, Inc."
   },
@@ -8926,6 +8922,10 @@
   {
     "Symbol": "SPE",
     "Name": "Special Opportunities Fund, Inc."
+  },
+  {
+    "Symbol": "SPE^C",
+    "Name": "SPE^C"
   },
   {
     "Symbol": "SPG",

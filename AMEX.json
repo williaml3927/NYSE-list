@@ -56,10 +56,6 @@
     "Name": "Avino Silver & Gold Mines Ltd."
   },
   {
-    "Symbol": "ATCH",
-    "Name": "AtlasClear Holdings, Inc."
-  },
-  {
     "Symbol": "ATNM",
     "Name": "Actinium Pharmaceuticals, Inc."
   },
@@ -468,10 +464,6 @@
     "Name": "Gunnison Copper Corp."
   },
   {
-    "Symbol": "HLSQ",
-    "Name": "Tessera Defense and Homeland Security"
-  },
-  {
     "Symbol": "HOST",
     "Name": "Host Digital Infrastructure LLC"
   },
@@ -566,10 +558,6 @@
   {
     "Symbol": "KAPA",
     "Name": "Kairos Pharma, Ltd."
-  },
-  {
-    "Symbol": "KNRX",
-    "Name": "Knorex Ltd."
   },
   {
     "Symbol": "KULR",
@@ -822,6 +810,10 @@
   {
     "Symbol": "PCG^H",
     "Name": "PCG^H"
+  },
+  {
+    "Symbol": "PCG^I",
+    "Name": "PCG^I"
   },
   {
     "Symbol": "PED",
