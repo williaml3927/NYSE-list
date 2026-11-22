@@ -360,6 +360,10 @@
     "Name": "flyExclusive, Inc."
   },
   {
+    "Symbol": "FMBM",
+    "Name": "F & M Bank Corp."
+  },
+  {
     "Symbol": "FSI",
     "Name": "Flexible Solutions International, Inc."
   },
@@ -484,10 +488,6 @@
     "Name": "i-80 Gold Corp."
   },
   {
-    "Symbol": "IBO",
-    "Name": "Impact BioMedical Inc."
-  },
-  {
     "Symbol": "IDR",
     "Name": "Idaho Strategic Resources, Inc."
   },
@@ -600,16 +600,16 @@
     "Name": "Luda Technology Group Limited"
   },
   {
-    "Symbol": "LXFR",
-    "Name": "Luxfer Holdings PLC"
-  },
-  {
     "Symbol": "MAIA",
     "Name": "MAIA Biotechnology, Inc."
   },
   {
     "Symbol": "MCRP",
     "Name": "Micropolis AI Robotics"
+  },
+  {
+    "Symbol": "MDRN",
+    "Name": "Modern Mining Technology Corp."
   },
   {
     "Symbol": "MGLD",
@@ -1158,6 +1158,10 @@
   {
     "Symbol": "ZDGE",
     "Name": "Zedge, Inc."
+  },
+  {
+    "Symbol": "ZOAR",
+    "Name": "Zoar Limited"
   },
   {
     "Symbol": "ZONE",

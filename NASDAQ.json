@@ -816,10 +816,6 @@
     "Name": "AmpliTech Group, Inc."
   },
   {
-    "Symbol": "AMPGZ",
-    "Name": "AmpliTech Group, Inc."
-  },
-  {
     "Symbol": "AMPH",
     "Name": "Amphastar Pharmaceuticals, Inc."
   },
@@ -910,6 +906,10 @@
   {
     "Symbol": "ANPA",
     "Name": "Rich Sparkle Holdings Limited"
+  },
+  {
+    "Symbol": "ANT",
+    "Name": "Anthropic, PBC"
   },
   {
     "Symbol": "ANTA",
@@ -2176,6 +2176,10 @@
     "Name": "BrenX Ltd."
   },
   {
+    "Symbol": "BRRK",
+    "Name": "Bluerock Acquisition Corp. II"
+  },
+  {
     "Symbol": "BRTM",
     "Name": "B&R Technology Merger Corp. Class A Ordinary Shares"
   },
@@ -2437,6 +2441,10 @@
   },
   {
     "Symbol": "CAPN",
+    "Name": "Cayson Acquisition Corp"
+  },
+  {
+    "Symbol": "CAPNR",
     "Name": "Cayson Acquisition Corp"
   },
   {
@@ -4108,10 +4116,6 @@
     "Name": "Duos Technologies Group, Inc."
   },
   {
-    "Symbol": "DVLT",
-    "Name": "Datavault AI Inc."
-  },
-  {
     "Symbol": "DWSN",
     "Name": "Dawson Geophysical Company"
   },
@@ -4778,6 +4782,10 @@
   {
     "Symbol": "FDBC",
     "Name": "Fidelity D & D Bancorp, Inc."
+  },
+  {
+    "Symbol": "FDGX",
+    "Name": "First Digital Acquisition Corp Ltd."
   },
   {
     "Symbol": "FDMM",
@@ -5676,6 +5684,10 @@
     "Name": "Galaxy Digital"
   },
   {
+    "Symbol": "GM",
+    "Name": "General Motors Company"
+  },
+  {
     "Symbol": "GMAB",
     "Name": "Genmab A/S"
   },
@@ -5938,6 +5950,10 @@
   {
     "Symbol": "GUAC",
     "Name": "Berto Acquisition Corp. II"
+  },
+  {
+    "Symbol": "GUER",
+    "Name": "Guerrilla RF, Inc."
   },
   {
     "Symbol": "GURE",
@@ -7444,10 +7460,6 @@
     "Name": "Koss Corporation"
   },
   {
-    "Symbol": "KOYN",
-    "Name": "CSLM Digital Asset Acquisition Corp III, Ltd"
-  },
-  {
     "Symbol": "KPLT",
     "Name": "Katapult Holdings, Inc."
   },
@@ -7577,6 +7589,10 @@
   },
   {
     "Symbol": "LAFA",
+    "Name": "LaFayette Acquisition Corp."
+  },
+  {
+    "Symbol": "LAFAR",
     "Name": "LaFayette Acquisition Corp."
   },
   {
@@ -7962,6 +7978,10 @@
   {
     "Symbol": "LOVE",
     "Name": "The Lovesac Company"
+  },
+  {
+    "Symbol": "LOVI",
+    "Name": "Live Oak Acquisition Corp. VI"
   },
   {
     "Symbol": "LPAA",
@@ -8378,10 +8398,6 @@
   {
     "Symbol": "MEOH",
     "Name": "Methanex Corporation"
-  },
-  {
-    "Symbol": "MERC",
-    "Name": "Mercer International Inc."
   },
   {
     "Symbol": "MESH",
@@ -9520,10 +9536,6 @@
     "Name": "newcleo plc"
   },
   {
-    "Symbol": "NWE",
-    "Name": "NorthWestern Energy Group, Inc."
-  },
-  {
     "Symbol": "NWFL",
     "Name": "Norwood Financial Corp."
   },
@@ -9900,12 +9912,8 @@
     "Name": "Opendoor Technologies Inc."
   },
   {
-    "Symbol": "OPENL",
-    "Name": "Opendoor Technologies Inc."
-  },
-  {
-    "Symbol": "OPENZ",
-    "Name": "Opendoor Technologies Inc."
+    "Symbol": "OPHI",
+    "Name": "CollPlant Biotechnologies Ltd."
   },
   {
     "Symbol": "OPI",
@@ -10264,10 +10272,6 @@
     "Name": "PicoCELA Inc."
   },
   {
-    "Symbol": "PCRX",
-    "Name": "Pacira BioSciences, Inc."
-  },
-  {
     "Symbol": "PCSA",
     "Name": "Processa Pharmaceuticals, Inc."
   },
@@ -10490,10 +10494,6 @@
   {
     "Symbol": "PLBY",
     "Name": "Playboy, Inc."
-  },
-  {
-    "Symbol": "PLCE",
-    "Name": "The Children's Place, Inc."
   },
   {
     "Symbol": "PLCI",
@@ -11836,10 +11836,6 @@
     "Name": "SC II Acquisition Corp."
   },
   {
-    "Symbol": "SCKT",
-    "Name": "Socket Mobile, Inc."
-  },
-  {
     "Symbol": "SCLX",
     "Name": "Scilex Holding Company"
   },
@@ -12060,10 +12056,6 @@
     "Name": "Shenandoah Telecommunications Company"
   },
   {
-    "Symbol": "SHFS",
-    "Name": "SHF Holdings, Inc."
-  },
-  {
     "Symbol": "SHIM",
     "Name": "Shimmick Corporation"
   },
@@ -12094,6 +12086,10 @@
   {
     "Symbol": "SHOT",
     "Name": "RMG ML Sports Holdings Class A Ordinary Shares"
+  },
+  {
+    "Symbol": "SHOTR",
+    "Name": "RMG ML Sports Holdings Rights"
   },
   {
     "Symbol": "SHPH",
@@ -12590,10 +12586,6 @@
   {
     "Symbol": "SSRM",
     "Name": "SSR Mining Inc."
-  },
-  {
-    "Symbol": "SSTI",
-    "Name": "SoundThinking, Inc."
   },
   {
     "Symbol": "SSYS",
@@ -13772,10 +13764,6 @@
     "Name": "Valion Bio, Inc."
   },
   {
-    "Symbol": "VBNK",
-    "Name": "VersaBank"
-  },
-  {
     "Symbol": "VC",
     "Name": "Visteon Corporation"
   },
@@ -14014,6 +14002,10 @@
   {
     "Symbol": "VRRM",
     "Name": "Verra Mobility Corporation"
+  },
+  {
+    "Symbol": "VRSA",
+    "Name": "Versa Bancorp"
   },
   {
     "Symbol": "VRSK",
@@ -14410,6 +14402,10 @@
   {
     "Symbol": "WW",
     "Name": "WW International, Inc."
+  },
+  {
+    "Symbol": "WWB",
+    "Name": "Windward Bio Group AG"
   },
   {
     "Symbol": "WWD",

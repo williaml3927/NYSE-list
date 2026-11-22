@@ -92,10 +92,6 @@
     "Name": "Accel Entertainment, Inc."
   },
   {
-    "Symbol": "ACH",
-    "Name": "Accendra Health, Inc."
-  },
-  {
     "Symbol": "ACHR",
     "Name": "Archer Aviation Inc."
   },
@@ -1434,10 +1430,6 @@
   {
     "Symbol": "BKE",
     "Name": "The Buckle, Inc."
-  },
-  {
-    "Symbol": "BKH",
-    "Name": "Black Hills Corporation"
   },
   {
     "Symbol": "BKKT",
@@ -4308,10 +4300,6 @@
     "Name": "GL^D"
   },
   {
-    "Symbol": "GM",
-    "Name": "General Motors Company"
-  },
-  {
     "Symbol": "GME",
     "Name": "GameStop Corp."
   },
@@ -4900,6 +4888,10 @@
     "Name": "BlackRock Corporate High Yield Fund, Inc."
   },
   {
+    "Symbol": "HZN",
+    "Name": "Bright Horizon Energy Corporation"
+  },
+  {
     "Symbol": "HZO",
     "Name": "MarineMax, Inc."
   },
@@ -5124,10 +5116,6 @@
     "Name": "Gartner, Inc."
   },
   {
-    "Symbol": "ITGR",
-    "Name": "Integer Holdings Corporation"
-  },
-  {
     "Symbol": "ITT",
     "Name": "ITT Inc."
   },
@@ -5182,6 +5170,10 @@
   {
     "Symbol": "JBI",
     "Name": "Janus International Group, Inc."
+  },
+  {
+    "Symbol": "JBK",
+    "Name": "Corporate Backed Trust Certificates, Goldman Sachs Capital I Securities-Backed Series 2004-6 04-6 A1 3.50"
   },
   {
     "Symbol": "JBL",
@@ -5576,10 +5568,6 @@
     "Name": "Kontoor Brands, Inc."
   },
   {
-    "Symbol": "KTF",
-    "Name": "DWS Municipal Income Trust"
-  },
-  {
     "Symbol": "KTH",
     "Name": "Corts Trust Peco Energy Capital Trust III"
   },
@@ -5762,6 +5750,10 @@
   {
     "Symbol": "LOB^A",
     "Name": "LOB^A"
+  },
+  {
+    "Symbol": "LOB^B",
+    "Name": "LOB^B"
   },
   {
     "Symbol": "LOCL",
@@ -7696,6 +7688,10 @@
     "Name": "Portland General Electric Company"
   },
   {
+    "Symbol": "PORT",
+    "Name": "Southport Acquisition Corp. II"
+  },
+  {
     "Symbol": "POST",
     "Name": "Post Holdings, Inc."
   },
@@ -8896,6 +8892,10 @@
     "Name": "Sonoco Products Company"
   },
   {
+    "Symbol": "SONN",
+    "Name": "The Southern Company"
+  },
+  {
     "Symbol": "SONY",
     "Name": "Sony Group Corporation"
   },
@@ -9700,6 +9700,10 @@
     "Name": "TXO Partners, L.P."
   },
   {
+    "Symbol": "TXR",
+    "Name": "Torex Resources Inc."
+  },
+  {
     "Symbol": "TXT",
     "Name": "Textron Inc."
   },
@@ -9914,10 +9918,6 @@
   {
     "Symbol": "UTL",
     "Name": "Unitil Corporation"
-  },
-  {
-    "Symbol": "UTZ",
-    "Name": "Utz Brands, Inc."
   },
   {
     "Symbol": "UVE",
@@ -10190,6 +10190,10 @@
   {
     "Symbol": "VVV",
     "Name": "Valvoline Inc."
+  },
+  {
+    "Symbol": "VVVV",
+    "Name": "vVARDIS Holding AG"
   },
   {
     "Symbol": "VVX",
