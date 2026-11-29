@@ -1388,8 +1388,12 @@
     "Name": "Brookfield Infrastructure Partners L.P."
   },
   {
-    "Symbol": "BIPC",
-    "Name": "Brookfield Infrastructure Corporation"
+    "Symbol": "BIPF^A",
+    "Name": "BIPF^A"
+  },
+  {
+    "Symbol": "BIPF^B",
+    "Name": "BIPF^B"
   },
   {
     "Symbol": "BIPH",
@@ -1402,14 +1406,6 @@
   {
     "Symbol": "BIPJ",
     "Name": "Brookfield Infrastructure Finance ULC"
-  },
-  {
-    "Symbol": "BIP^A",
-    "Name": "BIP^A"
-  },
-  {
-    "Symbol": "BIP^B",
-    "Name": "BIP^B"
   },
   {
     "Symbol": "BIRK",
@@ -7930,6 +7926,10 @@
   {
     "Symbol": "QRED",
     "Name": "Quasaredge Acquisition Corporation"
+  },
+  {
+    "Symbol": "QSPC",
+    "Name": "Quantum Space, Inc."
   },
   {
     "Symbol": "QSR",

@@ -1468,6 +1468,10 @@
     "Name": "Anavex Life Sciences Corp."
   },
   {
+    "Symbol": "AVZO",
+    "Name": "Avenzo Therapeutics, Inc."
+  },
+  {
     "Symbol": "AWRE",
     "Name": "Aware, Inc."
   },
@@ -1744,6 +1748,10 @@
     "Name": "Bank First Corporation"
   },
   {
+    "Symbol": "BFLR",
+    "Name": "BlueFlare, Inc."
+  },
+  {
     "Symbol": "BFRG",
     "Name": "Bullfrog AI Holdings, Inc."
   },
@@ -1836,6 +1844,10 @@
     "Name": "Baidu, Inc."
   },
   {
+    "Symbol": "BIDWR",
+    "Name": "Tribeca Strategic Acquisition Corp."
+  },
+  {
     "Symbol": "BIIB",
     "Name": "Biogen Inc."
   },
@@ -1860,6 +1872,10 @@
     "Name": "Allbirds, Inc."
   },
   {
+    "Symbol": "BITA",
+    "Name": "iShares Bitcoin Premium Income ETF"
+  },
+  {
     "Symbol": "BIVI",
     "Name": "BioVie Inc."
   },
@@ -1878,14 +1894,6 @@
   {
     "Symbol": "BJRI",
     "Name": "BJ's Restaurants, Inc."
-  },
-  {
-    "Symbol": "BKHA",
-    "Name": "Black Hawk Acquisition Corporation"
-  },
-  {
-    "Symbol": "BKHAR",
-    "Name": "Black Hawk Acquisition Corporation"
   },
   {
     "Symbol": "BKNG",
@@ -3084,6 +3092,10 @@
     "Name": "Euro Tech Holdings Company Limited"
   },
   {
+    "Symbol": "CLYD",
+    "Name": "Clywedog Therapeutics, Inc."
+  },
+  {
     "Symbol": "CLYM",
     "Name": "Climb Bio, Inc."
   },
@@ -3724,6 +3736,10 @@
     "Name": "Citizens Community Bancorp, Inc."
   },
   {
+    "Symbol": "CZZL",
+    "Name": "Cizzle Brands Corporation"
+  },
+  {
     "Symbol": "DAAQ",
     "Name": "Digital Asset Acquisition Corp."
   },
@@ -4164,10 +4180,6 @@
     "Name": "Eastern Bankshares, Inc."
   },
   {
-    "Symbol": "EBMT",
-    "Name": "Eagle Bancorp Montana, Inc."
-  },
-  {
     "Symbol": "EBON",
     "Name": "Ebang International Holdings Inc."
   },
@@ -4516,6 +4528,14 @@
     "Name": "EnerSyn Global Inc."
   },
   {
+    "Symbol": "ETHA",
+    "Name": "iShares Ethereum Trust ETF"
+  },
+  {
+    "Symbol": "ETHB",
+    "Name": "Ishares Staked Ethereum Trust ETF"
+  },
+  {
     "Symbol": "ETON",
     "Name": "Eton Pharmaceuticals, Inc."
   },
@@ -4582,6 +4602,10 @@
   {
     "Symbol": "EVRG",
     "Name": "Evergy, Inc."
+  },
+  {
+    "Symbol": "EVRL",
+    "Name": "Everli Global Holdings, Inc."
   },
   {
     "Symbol": "EWAV",
@@ -5048,10 +5072,6 @@
     "Name": "Foremost Clean Energy Ltd."
   },
   {
-    "Symbol": "FNGR",
-    "Name": "FingerMotion, Inc."
-  },
-  {
     "Symbol": "FNKO",
     "Name": "Funko, Inc."
   },
@@ -5412,6 +5432,10 @@
     "Name": "Gauzy Ltd."
   },
   {
+    "Symbol": "GAVA",
+    "Name": "Grayscale Avalanche Staking ETF"
+  },
+  {
     "Symbol": "GBC",
     "Name": "Georgia Banking Company, Inc."
   },
@@ -5634,6 +5658,10 @@
   {
     "Symbol": "GLBS",
     "Name": "Globus Maritime Limited"
+  },
+  {
+    "Symbol": "GLDI",
+    "Name": "UBS ETRACS Gold Shares Covered Call ETN"
   },
   {
     "Symbol": "GLE",
@@ -6064,6 +6092,10 @@
     "Name": "Horizon Bancorp, Inc."
   },
   {
+    "Symbol": "HBR",
+    "Name": "Canary HBAR ETF"
+  },
+  {
     "Symbol": "HBT",
     "Name": "HBT Financial, Inc."
   },
@@ -6106,10 +6138,6 @@
   {
     "Symbol": "HCSG",
     "Name": "Healthcare Services Group, Inc."
-  },
-  {
-    "Symbol": "HCTI",
-    "Name": "Healthcare Triangle, Inc."
   },
   {
     "Symbol": "HCWB",
@@ -6476,6 +6504,10 @@
     "Name": "Hyperion DeFi, Inc."
   },
   {
+    "Symbol": "HYPG",
+    "Name": "Grayscale Hyperliquid Staking ETF"
+  },
+  {
     "Symbol": "HYPR",
     "Name": "Hyperfine, Inc."
   },
@@ -6522,6 +6554,10 @@
   {
     "Symbol": "IBIO",
     "Name": "iBio, Inc."
+  },
+  {
+    "Symbol": "IBIT",
+    "Name": "iShares Bitcoin Trust ETF"
   },
   {
     "Symbol": "IBKR",
@@ -6938,10 +6974,6 @@
   {
     "Symbol": "IPDN",
     "Name": "Professional Diversity Network, Inc."
-  },
-  {
-    "Symbol": "IPFX",
-    "Name": "Inflection Point Acquisition Corp. VI"
   },
   {
     "Symbol": "IPGP",
@@ -8056,6 +8088,10 @@
     "Name": "Lightbridge Corporation"
   },
   {
+    "Symbol": "LTCC",
+    "Name": "Canary Litecoin ETF"
+  },
+  {
     "Symbol": "LTGO",
     "Name": "Latigo Biotherapeutics, Inc. Common Stock"
   },
@@ -8158,10 +8194,6 @@
   {
     "Symbol": "MAAS",
     "Name": "Maase Inc."
-  },
-  {
-    "Symbol": "MACI",
-    "Name": "Melar Acquisition Corp. I"
   },
   {
     "Symbol": "MAKO",
@@ -9044,6 +9076,10 @@
     "Name": "Neo-Concept International Group Holdings Limited"
   },
   {
+    "Symbol": "NCIQ",
+    "Name": "Hashdex Nasdaq CME Crypto Index ETF"
+  },
+  {
     "Symbol": "NCMI",
     "Name": "National CineMedia, Inc."
   },
@@ -9640,8 +9676,16 @@
     "Name": "Orchestra BioMed Holdings, Inc."
   },
   {
+    "Symbol": "OBMT",
+    "Name": "Opportunity Bancorp, Inc."
+  },
+  {
     "Symbol": "OBT",
     "Name": "Orange County Bancorp, Inc."
+  },
+  {
+    "Symbol": "OBTC",
+    "Name": "Osprey Bitcoin Trust"
   },
   {
     "Symbol": "OBX",
@@ -10178,10 +10222,6 @@
   {
     "Symbol": "PARK",
     "Name": "Park Dental Partners, Inc."
-  },
-  {
-    "Symbol": "PASG",
-    "Name": "Passage Bio, Inc."
   },
   {
     "Symbol": "PASW",
@@ -11436,10 +11476,6 @@
     "Name": "Relmada Therapeutics, Inc."
   },
   {
-    "Symbol": "RLYB",
-    "Name": "Rallybio Corporation"
-  },
-  {
     "Symbol": "RMBI",
     "Name": "Richmond Mutual Bancorporation, Inc."
   },
@@ -11478,6 +11514,10 @@
   {
     "Symbol": "RMTI",
     "Name": "Rockwell Medical, Inc."
+  },
+  {
+    "Symbol": "RMTX",
+    "Name": "Remix Therapeutics, Inc."
   },
   {
     "Symbol": "RNA",
@@ -11720,10 +11760,6 @@
     "Name": "Safety Insurance Group, Inc."
   },
   {
-    "Symbol": "SAFX",
-    "Name": "XCF Global, Inc."
-  },
-  {
     "Symbol": "SAGT",
     "Name": "Sagtec Global Limited"
   },
@@ -11833,6 +11869,10 @@
   },
   {
     "Symbol": "SCII",
+    "Name": "SC II Acquisition Corp."
+  },
+  {
+    "Symbol": "SCIIR",
     "Name": "SC II Acquisition Corp."
   },
   {
@@ -12264,6 +12304,10 @@
     "Name": "Solesence, Inc."
   },
   {
+    "Symbol": "SLVO",
+    "Name": "UBS ETRACS Silver Shares Covered Call ETN"
+  },
+  {
     "Symbol": "SLXN",
     "Name": "Silexion Therapeutics Corp"
   },
@@ -12394,6 +12438,10 @@
   {
     "Symbol": "SOHU",
     "Name": "Sohu.com Limited"
+  },
+  {
+    "Symbol": "SOLC",
+    "Name": "Canary Marinade Solana ETF"
   },
   {
     "Symbol": "SOLS",
@@ -12720,11 +12768,19 @@
     "Name": "SUI Group Holdings Limited"
   },
   {
+    "Symbol": "SUIS",
+    "Name": "Canary Staked SUI ETF"
+  },
+  {
     "Symbol": "SUJA",
     "Name": "Suja Life, Inc. Class A Common Stock"
   },
   {
     "Symbol": "SUMA",
+    "Name": "SUMA Acquisition Corporation"
+  },
+  {
+    "Symbol": "SUMAR",
     "Name": "SUMA Acquisition Corporation"
   },
   {
@@ -12976,6 +13032,14 @@
     "Name": "Dreamland Limited"
   },
   {
+    "Symbol": "TDOG",
+    "Name": "21Shares Dogecoin ETF"
+  },
+  {
+    "Symbol": "TDOT",
+    "Name": "21shares Polkadot Staking ETF"
+  },
+  {
     "Symbol": "TDTH",
     "Name": "Trident Digital Tech Holdings Ltd"
   },
@@ -13078,6 +13142,10 @@
   {
     "Symbol": "THRY",
     "Name": "Thryv Holdings, Inc."
+  },
+  {
+    "Symbol": "THYP",
+    "Name": "21shares Hyperliquid Staking ETF"
   },
   {
     "Symbol": "TIGO",
@@ -13404,6 +13472,10 @@
     "Name": "TSS, Inc."
   },
   {
+    "Symbol": "TSUI",
+    "Name": "21Shares Sui ETF"
+  },
+  {
     "Symbol": "TTAN",
     "Name": "ServiceTitan, Inc."
   },
@@ -13708,6 +13780,10 @@
     "Name": "United States Lime & Minerals, Inc."
   },
   {
+    "Symbol": "USOI",
+    "Name": "UBS ETRACS Crude Oil Shares Covered Call ETN"
+  },
+  {
     "Symbol": "UTHR",
     "Name": "United Therapeutics Corporation"
   },
@@ -13760,8 +13836,16 @@
     "Name": "Vivani Medical, Inc."
   },
   {
+    "Symbol": "VAVX",
+    "Name": "VanEck Avalanche ETF"
+  },
+  {
     "Symbol": "VBIO",
     "Name": "Valion Bio, Inc."
+  },
+  {
+    "Symbol": "VBNB",
+    "Name": "VanEck BNB ETF Common Shares of Beneficial Interest"
   },
   {
     "Symbol": "VC",
@@ -13822,6 +13906,10 @@
   {
     "Symbol": "VERX",
     "Name": "Vertex, Inc."
+  },
+  {
+    "Symbol": "VESI",
+    "Name": "Vesicor Therapeutics Holdings, Inc."
   },
   {
     "Symbol": "VFF",
@@ -14044,6 +14132,10 @@
     "Name": "Versant Media Group, Inc."
   },
   {
+    "Symbol": "VSOL",
+    "Name": "VanEck Solana ETF"
+  },
+  {
     "Symbol": "VSTM",
     "Name": "Verastem, Inc."
   },
@@ -14070,10 +14162,6 @@
   {
     "Symbol": "VUZI",
     "Name": "Vuzix Corporation"
-  },
-  {
-    "Symbol": "VVOS",
-    "Name": "Vivos Therapeutics, Inc."
   },
   {
     "Symbol": "VWAV",
@@ -14552,6 +14640,10 @@
     "Name": "DENTSPLY SIRONA Inc."
   },
   {
+    "Symbol": "XRPC",
+    "Name": "Canary XRP ETF"
+  },
+  {
     "Symbol": "XRPN",
     "Name": "Armada Acquisition Corp. II"
   },
@@ -14658,6 +14750,14 @@
   {
     "Symbol": "YQ",
     "Name": "17 Education & Technology Group Inc."
+  },
+  {
+    "Symbol": "YSAG",
+    "Name": "Y'all Street Physical Silver ETF"
+  },
+  {
+    "Symbol": "YSAU",
+    "Name": "Y'all Street Physical Gold ETF"
   },
   {
     "Symbol": "YSWY",
