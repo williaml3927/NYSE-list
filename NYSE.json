@@ -200,10 +200,6 @@
     "Name": "Grupo Aeromexico, S.A.B. de C.V"
   },
   {
-    "Symbol": "AES",
-    "Name": "The AES Corporation"
-  },
-  {
     "Symbol": "AESI",
     "Name": "Atlas Energy Solutions Inc."
   },
@@ -1552,10 +1548,6 @@
     "Name": "The Bank of Nova Scotia"
   },
   {
-    "Symbol": "BNT",
-    "Name": "Brookfield Wealth Solutions Ltd."
-  },
-  {
     "Symbol": "BNY",
     "Name": "The Bank of New York Mellon Cor"
   },
@@ -1594,10 +1586,6 @@
   {
     "Symbol": "BORR",
     "Name": "Borr Drilling Limited"
-  },
-  {
-    "Symbol": "BOW",
-    "Name": "Bowhead Specialty Holdings Inc."
   },
   {
     "Symbol": "BOX",
@@ -3048,10 +3036,6 @@
     "Name": "DUK^A"
   },
   {
-    "Symbol": "DV",
-    "Name": "DoubleVerify Holdings, Inc."
-  },
-  {
     "Symbol": "DVA",
     "Name": "DaVita Inc."
   },
@@ -4392,14 +4376,6 @@
     "Name": "Graphic Packaging Holding Company"
   },
   {
-    "Symbol": "GPMT",
-    "Name": "Granite Point Mortgage Trust Inc."
-  },
-  {
-    "Symbol": "GPMT^A",
-    "Name": "GPMT^A"
-  },
-  {
     "Symbol": "GPN",
     "Name": "Global Payments Inc."
   },
@@ -4886,10 +4862,6 @@
   {
     "Symbol": "HZN",
     "Name": "Bright Horizon Energy Corporation"
-  },
-  {
-    "Symbol": "HZO",
-    "Name": "MarineMax, Inc."
   },
   {
     "Symbol": "IAG",
@@ -6634,6 +6606,10 @@
   {
     "Symbol": "NFJ",
     "Name": "Virtus Dividend, Interest & Premium Strategy Fund"
+  },
+  {
+    "Symbol": "NG",
+    "Name": "NovaGold Resources Inc."
   },
   {
     "Symbol": "NGG",
@@ -8700,10 +8676,6 @@
     "Name": "Sinda Ltd."
   },
   {
-    "Symbol": "SITC",
-    "Name": "SITE Centers Corp."
-  },
-  {
     "Symbol": "SITE",
     "Name": "SiteOne Landscape Supply, Inc."
   },
@@ -9046,10 +9018,6 @@
   {
     "Symbol": "SSMR",
     "Name": "Sunshine Silver Mining & Refining Company"
-  },
-  {
-    "Symbol": "SST",
-    "Name": "System1, Inc."
   },
   {
     "Symbol": "SSTK",
@@ -9950,10 +9918,6 @@
   {
     "Symbol": "VAC",
     "Name": "Marriott Vacations Worldwide Corporation"
-  },
-  {
-    "Symbol": "VAL",
-    "Name": "Valaris Limited"
   },
   {
     "Symbol": "VALE",
